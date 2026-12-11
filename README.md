@@ -43,8 +43,12 @@
 
 ## 배포 주소
 
-- 실제 서비스 주소: **https://choijeongkon.github.io/gangbuk-premium-outlet/**
-- 저장소: https://github.com/choijeongkon/gangbuk-premium-outlet (public, `main` 루트, GitHub Pages)
+- 실제 서비스 주소: **https://choijeongkon.github.io/gangbuk-premiem-outlet/**
+- 저장소: https://github.com/choijeongkon/gangbuk-premiem-outlet (public, `main` 루트, GitHub Pages)
+
+> 저장소 이름이 `gangbuk-premiem-outlet`(premiem)으로 만들어져 있어 실제 주소도 이와 같습니다.
+> 저장소 이름을 `gangbuk-premium-outlet`(premium)으로 바꾸면 주소가 `https://choijeongkon.github.io/gangbuk-premium-outlet/` 로 바뀌므로,
+> 그때 `index.html`·`robots.txt`·`sitemap.xml` 의 주소 10곳을 함께 바꿔 다시 올려 주세요.
 
 아래 5곳은 위 주소로 맞춰 두었습니다. 나중에 도메인을 바꾸면 이 5곳을 함께 바꿔 주세요.
 

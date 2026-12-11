@@ -8,4 +8,4 @@ Allow: /
 User-agent: Yeti
 Allow: /
 
-Sitemap: https://choijeongkon.github.io/gangbuk-premium-outlet/sitemap.xml
+Sitemap: https://choijeongkon.github.io/gangbuk-premiem-outlet/sitemap.xml
